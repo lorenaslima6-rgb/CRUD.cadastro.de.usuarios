@@ -75,7 +75,7 @@ button {
     padding: 10px 15px;
     margin: 5px 2px;
     font-weight: 600;
-    background: #ff69b4; /* Rosa Choque */
+    background: #f36f9f; 
     color: #fff;
     transition: all 0.2s;
 }
@@ -85,12 +85,12 @@ button:hover {
     transform: translateY(-1px);
 }
 
-/* Botão de Salvar em destaque */
+
 #btnSalvar {
     width: 100%;
     margin-top: 10px;
     padding: 15px;
-    background: #f36f9f; /* Rosa mais forte */
+    background: #f36f9f; 
 }
 
 /* Botões Secundários (Rosa Claro) */

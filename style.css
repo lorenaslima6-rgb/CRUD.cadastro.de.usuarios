@@ -1,0 +1,155 @@
+/* Configurações de Fundo e Base */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    margin: 0;
+    padding: 40px;
+    min-height: 100vh;
+    background: url('wallpaper.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Imagem de Título */
+.header-image {
+    max-width: 250px;
+    margin-bottom: 30px;
+}
+
+/* Container Principal - AJUSTADO PARA LADO A LADO */
+.main-layout {
+    display: flex;
+    flex-direction: row; /* Altera de column para row */
+    align-items: flex-start;
+    gap: 30px; 
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* Estilo das Seções (Cards) */
+.section-card {
+    background: rgba(255, 245, 250, 0.95); /* Leve tom rosado no fundo */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2); /* Sombra rosada */
+    border: 1px solid #ffc1e3;
+    flex: 1; /* Faz com que as caixas dividam o espaço igualmente */
+}
+
+h2 {
+    font-size: 1.1rem;
+    color: #f36f9f; /* Rosa escuro */
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #ff69b4; /* Linha rosa */
+    padding-bottom: 10px;
+}
+
+/* Inputs com foco em Rosa */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    box-sizing: border-box;
+    transition: all 0.3s;
+}
+
+input:focus {
+    border-color: #ff69b4;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 105, 180, 0.5);
+}
+
+/* Botões Principais em Rosa */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    margin: 5px 2px;
+    font-weight: 600;
+    background: #ff69b4; /* Rosa Choque */
+    color: #fff;
+    transition: all 0.2s;
+}
+
+button:hover {
+    background: #e05297;
+    transform: translateY(-1px);
+}
+
+/* Botão de Salvar em destaque */
+#btnSalvar {
+    width: 100%;
+    margin-top: 10px;
+    padding: 15px;
+    background: #f36f9f; /* Rosa mais forte */
+}
+
+/* Botões Secundários (Rosa Claro) */
+#btnAZ, #btnRecente, #btnAntigo, #btnBuscar {
+    background: #fce4ec;
+    color: #f36f9f;
+    border: 1px solid #f8bbd0;
+}
+
+#btnAZ:hover, #btnRecente:hover, #btnAntigo:hover, #btnBuscar:hover {
+    background: #f8bbd0;
+}
+
+/* Lista de Usuários */
+#lista {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+#lista li {
+    background: #fff;
+    margin-bottom: 12px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #fce4ec;
+    font-size: 0.85rem;
+    color: #555;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#lista li strong {
+    color: #f36f9f;
+}
+
+/* Botões dentro da lista */
+.btnEditar, .btnRemover {
+    font-size: 0.75rem;
+    padding: 5px 10px;
+}
+
+.btnRemover {
+    background: #fff;
+    color: #f36f9f;
+    border: 1px solid #f36f9f;
+}
+
+.btnRemover:hover {
+    background: #fff0f6;
+    color: #f36f9f;
+}
+
+/* GIF fixo */
+.fixed-gif {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 400px;
+    opacity: 0.8;
+}

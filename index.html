@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de Usuários</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <img src="logo.nana - Editado.png" alt="Título" class="header-image">
+<div class="main-layout">
+    <section class="section-card">
+        <h2>Novo Usuário</h2>
+        <input type="text" id="codigo" placeholder="Código">
+        <input type="text" id="nome" placeholder="Nome">
+        <input type="email" id="email" placeholder="Email">
+        <input type="number" id="idade" placeholder="Idade">
+        <button id="btnSalvar">Salvar</button>
+    </section>
+    <section class="section-card">
+        <h2>Gerenciar Usuários</h2>
+        <input type="text" id="busca" placeholder="Buscar...">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+            <button id="btnBuscar">Buscar</button>
+            <button id="btnAZ">A-Z</button>
+            <button id="btnRecente">Recentes</button>
+            <button id="btnAntigo">Antigos</button>
+        </div>
+        <ul id="lista"></ul>
+    </section>
+
+</div>
+
+<img src="cantinho.nanas.png" class="fixed-gif">
+
+    </div>
+</body>
+</html>

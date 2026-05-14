@@ -4,6 +4,8 @@ Um sistema simples para gerenciamento de usuários (CRUD: create, read, update, 
 O projeto roda totalmente no navegador e armazena os dados em memória durante a execução.
 ---
 
+  * o VIDEO será atividade de casa e será entregue assim que possível. *
+
 ## Funcionalidades
 * **Cadastro de Usuários:** Permite adicionar novos usuários com Código, Nome, Email e Idade.
 * **Validações Inteligentes:**
@@ -24,3 +26,4 @@ O projeto deve ser estruturado com os seguintes arquivos na mesma pasta:
 ├── logo.nana - Editado.png   # Imagem do cabeçalho
 └── cantinho.nanas.png  # Imagem/GIF fixo decorativo
 ---
+
